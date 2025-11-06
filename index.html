@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Médica do Matheus — O Melhor Médico</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Clínica Médica do <span>Matheus</span></h1>
+    <h3> O Melhor Médico da Cidade </h3>
+    <div id="horaAtual"></div>
+  </header>
+
+  <main>
+    <section id="gerador" class="painel">
+      <h2>Solicitar Senha</h2>
+      <div class="botoes">
+        <button id="btnPreferencial">Preferencial 👵</button>
+        <button id="btnNormal">Normal 👨‍💼</button>
+        <button id="btnVirtual">Agendar Virtual 💻</button>
+      </div>
+    </section>
+
+    <section id="fila" class="painel">
+      <h2>Fila de Espera</h2>
+      <div id="lista-fila"></div>
+      <button id="btnChamar">Chamar Próximo</button>
+    </section>
+
+    <section id="relatorio" class="painel">
+      <h2>Painel de Atendimento</h2>
+      <p><strong>Em Atendimento:</strong> <span id="emAtendimento">Nenhum</span></p>
+      <p><strong>Últimas Chamadas:</strong></p>
+      <ul id="ultimasChamadas"></ul>
+      <p><strong>Tempo Médio de Atendimento:</strong> <span id="tma">--</span></p>
+      <p><strong>Total de Pacientes Atendidos:</strong> <span id="totalAtendidos">0</span></p>
+    </section>
+  </main>
+
+  <!-- Modal de Agendamento Virtual -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h3>Agendamento Virtual — Clínica do Matheus</h3>
+      <label>Nome do Paciente:</label>
+      <input type="text" id="nomeVirtual" placeholder="Digite seu nome">
+      <label>Data:</label>
+      <input type="date" id="dataVirtual">
+      <label>Hora:</label>
+      <input type="time" id="horaVirtual">
+      <div class="botoes">
+        <button id="confirmarAgendamento">Confirmar</button>
+        <button id="cancelarAgendamento">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Clínica Médica do Matheus — O Melhor Médico 💙</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
